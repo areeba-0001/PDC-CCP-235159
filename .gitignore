@@ -1,0 +1,8 @@
+input.csv
+serial_output/
+parallel_output/
+evidence/serial/
+evidence/parallel_*/
+__pycache__/
+.venv/
+*.pyc
